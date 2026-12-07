@@ -19,5 +19,5 @@
 <a href="https://sistema-atas-beryl.vercel.app"><img src="assets/projeto-2.svg?v=a232bcb3" width="49%" alt="Sistema Comercial: Catálogo de atas de registro de preços com vitrine para clientes, solicitações de adesão e painel de gestão."></a>
 <a href="https://projeto-separacao.vercel.app"><img src="assets/projeto-3.svg?v=c9e181a6" width="49%" alt="Separação de Materiais: Separação, conferência cega e recebimento de ordens de produção pelo celular, com leitura de código e tratamento de divergências."></a>
 <a href="https://centro-custo-demo.onrender.com"><img src="assets/projeto-4.svg?v=8041449f" width="49%" alt="Centro de Custo: Lançamentos por centro de custo com importação de planilhas, painel e relatórios em PDF e Excel."></a>
-<img src="assets/projeto-5.svg?v=e1417c20" width="49%" alt="Identificação de Metálicos: Identifica conjuntos metálicos sem etiqueta a partir de uma foto, com visão computacional, filtro por medidas e o desenho técnico ao lado para confirmar.">
+<a href="https://identificador-pecas.vercel.app"><img src="assets/projeto-5.svg?v=0ddec826" width="49%" alt="Identificação de Metálicos: Identifica conjuntos metálicos sem etiqueta a partir de uma foto, com visão computacional, filtro por medidas e o desenho técnico ao lado para confirmar."></a>
 </p>
