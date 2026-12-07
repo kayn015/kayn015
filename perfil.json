@@ -85,8 +85,8 @@
   ],
   "secoes": {
     "sobre": "FICHA",
-    "tecnologias": "ARSENAL",
-    "projetos": "MISSÕES",
+    "tecnologias": "TECNOLOGIAS",
+    "projetos": "PROJETOS",
     "contatos": "CONTATO"
   },
   "textoBotaoProjeto": "ABRIR DEMONSTRAÇÃO",

@@ -139,7 +139,7 @@ function cartao(proj, i) {
   const temLink = Boolean(proj.link);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(proj.nome)}: ${esc(proj.descricao)}">
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="${C.painel}" stroke="${C.borda}" stroke-width="2"/>
-<text x="26" y="40" font-family="${TXT}" font-size="13" font-weight="700" letter-spacing="4" fill="${C.destaque}">MISSÃO ${String(i + 1).padStart(2, "0")}</text>
+<text x="26" y="40" font-family="${TXT}" font-size="13" font-weight="700" letter-spacing="4" fill="${C.destaque}">PROJETO ${String(i + 1).padStart(2, "0")}</text>
 <text x="26" y="82" font-family="${TIT}" font-size="36" letter-spacing="1" fill="${C.texto}">${esc(String(proj.nome).toUpperCase())}</text>
 ${linhas.map((l, j) => `<text x="26" y="${112 + j * 20}" font-family="${TXT}" font-size="15" fill="${C.suave}">${esc(l)}</text>`).join("")}
 ${tags}
