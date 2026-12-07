@@ -61,6 +61,16 @@
         "SQLite"
       ],
       "link": ""
+    },
+    {
+      "nome": "Identificação de Metálicos",
+      "descricao": "Identifica conjuntos metálicos sem etiqueta a partir de uma foto, com visão computacional, filtro por medidas e o desenho técnico ao lado para confirmar.",
+      "tags": [
+        "Python",
+        "PyTorch",
+        "Next.js"
+      ],
+      "link": ""
     }
   ],
   "contatos": [

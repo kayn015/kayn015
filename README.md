@@ -19,4 +19,5 @@
 <a href="https://sistema-atas-beryl.vercel.app"><img src="assets/projeto-2.svg?v=77df4b59" width="49%" alt="Sistema Comercial: Catálogo de atas de registro de preços com vitrine para clientes, solicitações de adesão e painel de gestão."></a>
 <img src="assets/projeto-3.svg?v=54a005f7" width="49%" alt="Separação de Materiais: Separação, conferência cega e recebimento de ordens de produção pelo celular, com leitura de código e tratamento de divergências.">
 <img src="assets/projeto-4.svg?v=234c36a0" width="49%" alt="Centro de Custo: Lançamentos por centro de custo com importação de planilhas, painel e relatórios em PDF e Excel.">
+<img src="assets/projeto-5.svg?v=7405ca24" width="49%" alt="Identificação de Metálicos: Identifica conjuntos metálicos sem etiqueta a partir de uma foto, com visão computacional, filtro por medidas e o desenho técnico ao lado para confirmar.">
 </p>
