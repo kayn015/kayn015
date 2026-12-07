@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.svg?v=fea0ec65" width="100%" alt="Kayky Barros · Desenvolvedor Full Stack"></p>
 
-<p><img src="assets/secao-1.svg?v=0d9f9d25" width="100%" alt="FICHA"></p>
+<p><img src="assets/secao-1.svg?v=9602c652" width="100%" alt="SOBRE MIM"></p>
 
 <p>Sou desenvolvedor full stack e gosto de transformar rotinas manuais em sistemas simples de usar.</p>
 
